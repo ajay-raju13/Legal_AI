@@ -1,7 +1,0 @@
-fastapi
-uvicorn[standard]
-python-multipart
-supabase
-python-dotenv
-pymupdf
-python-docx

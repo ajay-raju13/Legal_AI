@@ -1,0 +1,44 @@
+[
+  {
+    "id": "778c3678-dac3-4ad5-a621-cc3baf16d0d2",
+    "title": "Synthetic_Data_Processing_Agreement.docx",
+    "document_type": "DOCX",
+    "status": "ANALYZED",
+    "version": "1.0",
+    "language": "English",
+    "page_count": 1,
+    "summary": "Security Controls\n\nThe Processor shall maintain access controls, encryption where commercially reasonable, logging, vulnerability management, and employee security training. Security Incident Notification\n\nThe Processor shall notify the Customer of a confirmed personal-data security incident within seventy-two (72) hours after becoming aware of it. Data Retention\n\nThe Processor shall retain Customer Data for ninety (90) days after termination unless otherwise required by law. Data Deletion\n\nFollowing termination, the Processor shall delete or return Customer Data within ninety (90) days. Processor Obligations\n\nThe Processor shall maintain security controls, restrict data use to the agreed purpose, respond to Customer requests, and provide periodic security information.",
+    "risk_score": 0,
+    "compliance_score": 38,
+    "metadata_json": {
+      "file_path": "D:\\Hacakthon\\Legal_agent\\dashboard\\backend\\uploads\\befd1ce2-e323-4f1d-80ca-6c77969fda4a.docx",
+      "file_size": 37674,
+      "original_file_name": "Synthetic_Data_Processing_Agreement.docx"
+    },
+    "file_path": "D:\\Hacakthon\\Legal_agent\\dashboard\\backend\\uploads\\befd1ce2-e323-4f1d-80ca-6c77969fda4a.docx",
+    "file_size": 37674,
+    "original_file_name": "Synthetic_Data_Processing_Agreement.docx",
+    "upload_date": null
+  },
+  {
+    "id": "23a9f5a7-9a83-4641-8b1b-c1cb45b6fe17",
+    "title": "Synthetic_Vendor_Service_Agreement_Hackathon.docx",
+    "document_type": "DOCX",
+    "status": "ANALYZED",
+    "version": "1.0",
+    "language": "English",
+    "page_count": 1,
+    "summary": "SYNTHETIC SAMPLE \u2013 VENDOR SERVICE AGREEMENT\n\nFor Legal Intelligence Copilot Hackathon Demonstration Only\n\nDocument Version: 1.0\n\nIssue Date: 08 August 2026\n\nExpiry Date: 07 August 2027\n\nDocument Type: Vendor Service Agreement\n\n1. Confidentiality\n\nEach party shall protect confidential business, technical, financial, and customer information received from the other party and shall use such information only for purposes of performing this Agreement. Data Protection and Security\n\nThe Vendor shall implement reasonable administrative, technical, and organizational safeguards for Customer Data. Security Incident Notification\n\nThe Vendor shall notify the Customer of a confirmed security incident affecting Customer Data within seventy-two (72) hours after becoming aware of the incident. Vendor Obligations\n\nThe Vendor shall maintain appropriate access controls, provide monthly service reports, perform daily backups, protect Customer Data, and notify the Customer of confirmed security incidents within the period specified in this Agreement.",
+    "risk_score": 0,
+    "compliance_score": 75,
+    "metadata_json": {
+      "file_path": "D:\\Hacakthon\\Legal_agent\\dashboard\\backend\\uploads\\21ba4767-ac85-477e-95a6-196cdae2b97a.docx",
+      "file_size": 38329,
+      "original_file_name": "Synthetic_Vendor_Service_Agreement_Hackathon.docx"
+    },
+    "file_path": "D:\\Hacakthon\\Legal_agent\\dashboard\\backend\\uploads\\21ba4767-ac85-477e-95a6-196cdae2b97a.docx",
+    "file_size": 38329,
+    "original_file_name": "Synthetic_Vendor_Service_Agreement_Hackathon.docx",
+    "upload_date": null
+  }
+]

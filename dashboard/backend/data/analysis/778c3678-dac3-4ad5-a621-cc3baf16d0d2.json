@@ -1,0 +1,268 @@
+{
+  "summary": "Security Controls\n\nThe Processor shall maintain access controls, encryption where commercially reasonable, logging, vulnerability management, and employee security training. Security Incident Notification\n\nThe Processor shall notify the Customer of a confirmed personal-data security incident within seventy-two (72) hours after becoming aware of it. Data Retention\n\nThe Processor shall retain Customer Data for ninety (90) days after termination unless otherwise required by law. Data Deletion\n\nFollowing termination, the Processor shall delete or return Customer Data within ninety (90) days. Processor Obligations\n\nThe Processor shall maintain security controls, restrict data use to the agreed purpose, respond to Customer requests, and provide periodic security information.",
+  "risk_score": 0,
+  "compliance_score": 38,
+  "status": "ANALYZED",
+  "clauses": [
+    {
+      "clause_name": "SYNTHETIC DEMO DOCUMENT",
+      "category": "General",
+      "clause_text": "SYNTHETIC DEMO DOCUMENT \u2013 FOR HACKATHON USE ONLY",
+      "page_number": 1,
+      "risk_level": "Low",
+      "confidence_score": 0.55
+    },
+    {
+      "clause_name": "This Data Processing Agreement is between ExampleTech Solutio",
+      "category": "General",
+      "clause_text": "This Data Processing Agreement is between ExampleTech Solutions Pvt.",
+      "page_number": 1,
+      "risk_level": "Low",
+      "confidence_score": 0.55
+    },
+    {
+      "clause_name": "Ltd. (Customer) and Acme Cloud Services Pvt.",
+      "category": "General",
+      "clause_text": "Ltd. (Customer) and Acme Cloud Services Pvt.",
+      "page_number": 1,
+      "risk_level": "Low",
+      "confidence_score": 0.55
+    },
+    {
+      "clause_name": "It is fictional and created solely for software demonstration",
+      "category": "General",
+      "clause_text": "It is fictional and created solely for software demonstration.",
+      "page_number": 1,
+      "risk_level": "Low",
+      "confidence_score": 0.55
+    },
+    {
+      "clause_name": "The Processor may process Customer Data only to provide cloud",
+      "category": "General",
+      "clause_text": "The Processor may process Customer Data only to provide cloud hosting, monitoring, support, and backup services under the related service agreement.",
+      "page_number": 1,
+      "risk_level": "Low",
+      "confidence_score": 0.55
+    },
+    {
+      "clause_name": "The Processor shall maintain access controls",
+      "category": "General",
+      "clause_text": "The Processor shall maintain access controls, encryption where commercially reasonable, logging, vulnerability management, and employee security training.",
+      "page_number": 1,
+      "risk_level": "Low",
+      "confidence_score": 0.55
+    },
+    {
+      "clause_name": "The Processor may appoint sub-processors without obtaining pr",
+      "category": "General",
+      "clause_text": "The Processor may appoint sub-processors without obtaining prior written approval from the Customer, provided that the Processor remains responsible for their activities.",
+      "page_number": 1,
+      "risk_level": "Low",
+      "confidence_score": 0.55
+    },
+    {
+      "clause_name": "Security Incident Notification",
+      "category": "General",
+      "clause_text": "Security Incident Notification",
+      "page_number": 1,
+      "risk_level": "Low",
+      "confidence_score": 0.55
+    },
+    {
+      "clause_name": "The Processor shall notify the Customer of a confirmed person",
+      "category": "General",
+      "clause_text": "The Processor shall notify the Customer of a confirmed personal-data security incident within seventy-two (72) hours after becoming aware of it.",
+      "page_number": 1,
+      "risk_level": "Low",
+      "confidence_score": 0.55
+    },
+    {
+      "clause_name": "The Processor shall retain Customer Data for ninety",
+      "category": "Termination",
+      "clause_text": "The Processor shall retain Customer Data for ninety (90) days after termination unless otherwise required by law.",
+      "page_number": 1,
+      "risk_level": "Medium",
+      "confidence_score": 0.7
+    },
+    {
+      "clause_name": "Following termination",
+      "category": "Termination",
+      "clause_text": "Following termination, the Processor shall delete or return Customer Data within ninety (90) days.",
+      "page_number": 1,
+      "risk_level": "Medium",
+      "confidence_score": 0.7
+    },
+    {
+      "clause_name": "The Customer may request an annual security questionnaire and",
+      "category": "General",
+      "clause_text": "The Customer may request an annual security questionnaire and a summary of relevant controls.",
+      "page_number": 1,
+      "risk_level": "Low",
+      "confidence_score": 0.55
+    },
+    {
+      "clause_name": "The Processor is not required to provide on-site audit access",
+      "category": "General",
+      "clause_text": "The Processor is not required to provide on-site audit access.",
+      "page_number": 1,
+      "risk_level": "Low",
+      "confidence_score": 0.55
+    },
+    {
+      "clause_name": "Personnel authorized to process Customer Data shall be subjec",
+      "category": "Confidentiality",
+      "clause_text": "Personnel authorized to process Customer Data shall be subject to confidentiality obligations.",
+      "page_number": 1,
+      "risk_level": "Low",
+      "confidence_score": 0.7
+    },
+    {
+      "clause_name": "The Processor shall maintain security controls",
+      "category": "General",
+      "clause_text": "The Processor shall maintain security controls, restrict data use to the agreed purpose, respond to Customer requests, and provide periodic security information.",
+      "page_number": 1,
+      "risk_level": "Low",
+      "confidence_score": 0.55
+    },
+    {
+      "clause_name": "For demo compliance checks",
+      "category": "General",
+      "clause_text": "For demo compliance checks, example company rules may require prior approval for sub-processors, security incident notification within 24 hours, deletion within 30 days, and stronger audit rights.",
+      "page_number": 1,
+      "risk_level": "Low",
+      "confidence_score": 0.55
+    }
+  ],
+  "entities": [
+    {
+      "entity_type": "DATE",
+      "entity_value": "08 August 2026",
+      "page_number": 1,
+      "confidence_score": 0.82
+    },
+    {
+      "entity_type": "DATE",
+      "entity_value": "07 August 2027",
+      "page_number": 1,
+      "confidence_score": 0.82
+    },
+    {
+      "entity_type": "DURATION",
+      "entity_value": "30 days",
+      "page_number": 1,
+      "confidence_score": 0.72
+    }
+  ],
+  "risks": [],
+  "obligations": [
+    {
+      "party": "Both Parties",
+      "action": "Security Controls\n\nThe Processor shall maintain access controls, encryption where commercially reasonable, logging, vulnerability management, and employee security training.",
+      "deadline": null,
+      "priority": "Medium",
+      "status": "Pending",
+      "page_number": 1
+    },
+    {
+      "party": "Customer",
+      "action": "Security Incident Notification\n\nThe Processor shall notify the Customer of a confirmed personal-data security incident within seventy-two (72) hours after becoming aware of it.",
+      "deadline": null,
+      "priority": "Medium",
+      "status": "Pending",
+      "page_number": 1
+    },
+    {
+      "party": "Customer",
+      "action": "Data Retention\n\nThe Processor shall retain Customer Data for ninety (90) days after termination unless otherwise required by law.",
+      "deadline": null,
+      "priority": "High",
+      "status": "Pending",
+      "page_number": 1
+    },
+    {
+      "party": "Customer",
+      "action": "Data Deletion\n\nFollowing termination, the Processor shall delete or return Customer Data within ninety (90) days.",
+      "deadline": null,
+      "priority": "Medium",
+      "status": "Pending",
+      "page_number": 1
+    },
+    {
+      "party": "Customer",
+      "action": "Confidentiality\n\nPersonnel authorized to process Customer Data shall be subject to confidentiality obligations.",
+      "deadline": null,
+      "priority": "Medium",
+      "status": "Pending",
+      "page_number": 1
+    },
+    {
+      "party": "Customer",
+      "action": "Processor Obligations\n\nThe Processor shall maintain security controls, restrict data use to the agreed purpose, respond to Customer requests, and provide periodic security information.",
+      "deadline": null,
+      "priority": "Medium",
+      "status": "Pending",
+      "page_number": 1
+    }
+  ],
+  "compliance_checks": [
+    {
+      "rule_name": "Liability Cap Defined",
+      "status": "Fail",
+      "reason": "Liability Cap Defined was not detected in the document.",
+      "page_number": null
+    },
+    {
+      "rule_name": "Confidentiality Clause Present",
+      "status": "Pass",
+      "reason": "Confidentiality obligations are defined.",
+      "page_number": 1
+    },
+    {
+      "rule_name": "Termination Clause Present",
+      "status": "Pass",
+      "reason": "Contract termination or expiry terms are present.",
+      "page_number": 1
+    },
+    {
+      "rule_name": "Governing Law Specified",
+      "status": "Fail",
+      "reason": "Governing Law Specified was not detected in the document.",
+      "page_number": null
+    },
+    {
+      "rule_name": "Payment Terms Defined",
+      "status": "Pass",
+      "reason": "Payment or fee terms are referenced.",
+      "page_number": 1
+    },
+    {
+      "rule_name": "IP Ownership Clarified",
+      "status": "Fail",
+      "reason": "IP Ownership Clarified was not detected in the document.",
+      "page_number": null
+    },
+    {
+      "rule_name": "Data Protection Addressed",
+      "status": "Fail",
+      "reason": "Data Protection Addressed was not detected in the document.",
+      "page_number": null
+    },
+    {
+      "rule_name": "Force Majeure Included",
+      "status": "Fail",
+      "reason": "Force Majeure Included was not detected in the document.",
+      "page_number": null
+    }
+  ],
+  "summaries": [
+    {
+      "summary_type": "Executive",
+      "summary_text": "Security Controls\n\nThe Processor shall maintain access controls, encryption where commercially reasonable, logging, vulnerability management, and employee security training. Security Incident Notification\n\nThe Processor shall notify the Customer of a confirmed personal-data security incident within seventy-two (72) hours after becoming aware of it. Data Retention\n\nThe Processor shall retain Customer Data for ninety (90) days after termination unless otherwise required by law. Data Deletion\n\nFollowing termination, the Processor shall delete or return Customer Data within ninety (90) days. Processor Obligations\n\nThe Processor shall maintain security controls, restrict data use to the agreed purpose, respond to Customer requests, and provide periodic security information."
+    },
+    {
+      "summary_type": "Analysis",
+      "summary_text": "Extracted 16 clauses, 3 entities, 0 risks, and 6 obligations. Risk score: 0/100. Compliance score: 38/100."
+    }
+  ],
+  "notifications": []
+}
