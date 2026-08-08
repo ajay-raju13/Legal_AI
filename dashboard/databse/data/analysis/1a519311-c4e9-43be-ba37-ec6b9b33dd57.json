@@ -1,0 +1,416 @@
+{
+  "summary": "SYNTHETIC SAMPLE \u2013 VENDOR SERVICE AGREEMENT\n\nFor Legal Intelligence Copilot Hackathon Demonstration Only\n\nDocument Version: 1.0\n\nIssue Date: 08 August 2026\n\nExpiry Date: 07 August 2027\n\nDocument Type: Vendor Service Agreement\n\n1. Confidentiality\n\nEach party shall protect confidential business, technical, financial, and customer information received from the other party and shall use such information only for purposes of performing this Agreement. Data Protection and Security\n\nThe Vendor shall implement reasonable administrative, technical, and organizational safeguards for Customer Data. Security Incident Notification\n\nThe Vendor shall notify the Customer of a confirmed security incident affecting Customer Data within seventy-two (72) hours after becoming aware of the incident. Vendor Obligations\n\nThe Vendor shall maintain appropriate access controls, provide monthly service reports, perform daily backups, protect Customer Data, and notify the Customer of confirmed security incidents within the period specified in this Agreement.",
+  "risk_score": 0,
+  "compliance_score": 75,
+  "status": "ANALYZED",
+  "clauses": [
+    {
+      "clause_name": "SYNTHETIC SAMPLE",
+      "category": "General",
+      "clause_text": "SYNTHETIC SAMPLE \u2013 VENDOR SERVICE AGREEMENT",
+      "page_number": 1,
+      "risk_level": "Low",
+      "confidence_score": 0.55
+    },
+    {
+      "clause_name": "For Legal Intelligence Copilot Hackathon Demonstration Only",
+      "category": "General",
+      "clause_text": "For Legal Intelligence Copilot Hackathon Demonstration Only",
+      "page_number": 1,
+      "risk_level": "Low",
+      "confidence_score": 0.55
+    },
+    {
+      "clause_name": "This Vendor Service Agreement",
+      "category": "General",
+      "clause_text": "This Vendor Service Agreement (the \u201cAgreement\u201d) is entered into between ExampleTech Solutions Pvt.",
+      "page_number": 1,
+      "risk_level": "Low",
+      "confidence_score": 0.55
+    },
+    {
+      "clause_name": "Ltd. (the \u201cCustomer\u201d) and Acme Cloud Services Pvt.",
+      "category": "General",
+      "clause_text": "Ltd. (the \u201cCustomer\u201d) and Acme Cloud Services Pvt.",
+      "page_number": 1,
+      "risk_level": "Low",
+      "confidence_score": 0.55
+    },
+    {
+      "clause_name": "This document is fictional and created solely for software de",
+      "category": "General",
+      "clause_text": "This document is fictional and created solely for software demonstration.",
+      "page_number": 1,
+      "risk_level": "Low",
+      "confidence_score": 0.55
+    },
+    {
+      "clause_name": "The Vendor shall provide managed cloud hosting",
+      "category": "General",
+      "clause_text": "The Vendor shall provide managed cloud hosting, application monitoring, technical support, backup services, and security monitoring as described in the applicable statement of work.",
+      "page_number": 1,
+      "risk_level": "Low",
+      "confidence_score": 0.55
+    },
+    {
+      "clause_name": "The Customer shall pay each valid invoice within sixty",
+      "category": "Payment & Fees",
+      "clause_text": "The Customer shall pay each valid invoice within sixty (60) calendar days from the invoice date.",
+      "page_number": 1,
+      "risk_level": "Low",
+      "confidence_score": 0.75
+    },
+    {
+      "clause_name": "Disputed amounts may be withheld until the dispute is resolve",
+      "category": "General",
+      "clause_text": "Disputed amounts may be withheld until the dispute is resolved.",
+      "page_number": 1,
+      "risk_level": "Low",
+      "confidence_score": 0.55
+    },
+    {
+      "clause_name": "Each party shall protect confidential business",
+      "category": "Confidentiality",
+      "clause_text": "Each party shall protect confidential business, technical, financial, and customer information received from the other party and shall use such information only for purposes of performing this Agreement.",
+      "page_number": 1,
+      "risk_level": "Low",
+      "confidence_score": 0.7
+    },
+    {
+      "clause_name": "The Vendor shall implement reasonable administrative",
+      "category": "General",
+      "clause_text": "The Vendor shall implement reasonable administrative, technical, and organizational safeguards for Customer Data.",
+      "page_number": 1,
+      "risk_level": "Low",
+      "confidence_score": 0.55
+    },
+    {
+      "clause_name": "Customer Data shall not be used for purposes unrelated to the",
+      "category": "General",
+      "clause_text": "Customer Data shall not be used for purposes unrelated to the Services without the Customer\u2019s prior written approval.",
+      "page_number": 1,
+      "risk_level": "Low",
+      "confidence_score": 0.55
+    },
+    {
+      "clause_name": "Security Incident Notification",
+      "category": "General",
+      "clause_text": "Security Incident Notification",
+      "page_number": 1,
+      "risk_level": "Low",
+      "confidence_score": 0.55
+    },
+    {
+      "clause_name": "The Vendor shall notify the Customer of a confirmed security",
+      "category": "General",
+      "clause_text": "The Vendor shall notify the Customer of a confirmed security incident affecting Customer Data within seventy-two (72) hours after becoming aware of the incident.",
+      "page_number": 1,
+      "risk_level": "Low",
+      "confidence_score": 0.55
+    },
+    {
+      "clause_name": "The Vendor shall be liable for all direct",
+      "category": "Limitation of Liability",
+      "clause_text": "The Vendor shall be liable for all direct, indirect, incidental, consequential, special, and other damages arising from the Services, without any maximum aggregate limitation of liability.",
+      "page_number": 1,
+      "risk_level": "Low",
+      "confidence_score": 0.7
+    },
+    {
+      "clause_name": "The Customer may request information about the Vendor",
+      "category": "General",
+      "clause_text": "The Customer may request information about the Vendor\u2019s security controls once per year.",
+      "page_number": 1,
+      "risk_level": "Low",
+      "confidence_score": 0.55
+    },
+    {
+      "clause_name": "The Vendor may satisfy such requests by providing a general s",
+      "category": "General",
+      "clause_text": "The Vendor may satisfy such requests by providing a general security summary.",
+      "page_number": 1,
+      "risk_level": "Low",
+      "confidence_score": 0.55
+    },
+    {
+      "clause_name": "On-site audits or independent assessments are not required un",
+      "category": "General",
+      "clause_text": "On-site audits or independent assessments are not required under this Agreement.",
+      "page_number": 1,
+      "risk_level": "Low",
+      "confidence_score": 0.55
+    },
+    {
+      "clause_name": "The Vendor shall maintain commercial general liability insura",
+      "category": "General",
+      "clause_text": "The Vendor shall maintain commercial general liability insurance with coverage of at least INR 10,00,000 during the term of the Agreement.",
+      "page_number": 1,
+      "risk_level": "Low",
+      "confidence_score": 0.55
+    },
+    {
+      "clause_name": "The Vendor shall provide the Customer with a monthly service",
+      "category": "General",
+      "clause_text": "The Vendor shall provide the Customer with a monthly service availability and incident report no later than the fifth (5th) calendar day of the following month.",
+      "page_number": 1,
+      "risk_level": "Low",
+      "confidence_score": 0.55
+    },
+    {
+      "clause_name": "The Vendor shall perform backups of production data at least",
+      "category": "General",
+      "clause_text": "The Vendor shall perform backups of production data at least once every twenty-four (24) hours and retain backup copies for thirty (30) days.",
+      "page_number": 1,
+      "risk_level": "Low",
+      "confidence_score": 0.55
+    },
+    {
+      "clause_name": "Either party may terminate this Agreement for convenience by",
+      "category": "Termination",
+      "clause_text": "Either party may terminate this Agreement for convenience by providing thirty (30) days\u2019 written notice.",
+      "page_number": 1,
+      "risk_level": "Medium",
+      "confidence_score": 0.7
+    },
+    {
+      "clause_name": "Either party may terminate for a material breach if the breac",
+      "category": "Termination",
+      "clause_text": "Either party may terminate for a material breach if the breach is not cured within thirty (30) days after written notice.",
+      "page_number": 1,
+      "risk_level": "Medium",
+      "confidence_score": 0.7
+    },
+    {
+      "clause_name": "This Agreement shall be governed by the laws applicable in th",
+      "category": "Governing Law",
+      "clause_text": "This Agreement shall be governed by the laws applicable in the jurisdiction in which the Customer is incorporated.",
+      "page_number": 1,
+      "risk_level": "Low",
+      "confidence_score": 0.7
+    },
+    {
+      "clause_name": "The Vendor shall maintain appropriate access controls",
+      "category": "General",
+      "clause_text": "The Vendor shall maintain appropriate access controls, provide monthly service reports, perform daily backups, protect Customer Data, and notify the Customer of confirmed security incidents within the period specified in this Agreement.",
+      "page_number": 1,
+      "risk_level": "Low",
+      "confidence_score": 0.55
+    },
+    {
+      "clause_name": "This synthetic contract intentionally contains terms that can",
+      "category": "General",
+      "clause_text": "This synthetic contract intentionally contains terms that can be flagged by a contract compliance system.",
+      "page_number": 1,
+      "risk_level": "Low",
+      "confidence_score": 0.55
+    },
+    {
+      "clause_name": "For demonstration",
+      "category": "Limitation of Liability",
+      "clause_text": "For demonstration, a company policy may require payment within 30 days, a liability cap, security incident notification within 24 hours, stronger audit rights, and insurance coverage of at least INR 50,00,000.",
+      "page_number": 1,
+      "risk_level": "Low",
+      "confidence_score": 0.7
+    },
+    {
+      "clause_name": "These policies should be entered separately into the applicat",
+      "category": "General",
+      "clause_text": "These policies should be entered separately into the application\u2019s compliance_rules table.",
+      "page_number": 1,
+      "risk_level": "Low",
+      "confidence_score": 0.55
+    }
+  ],
+  "entities": [
+    {
+      "entity_type": "DATE",
+      "entity_value": "08 August 2026",
+      "page_number": 1,
+      "confidence_score": 0.82
+    },
+    {
+      "entity_type": "DATE",
+      "entity_value": "07 August 2027",
+      "page_number": 1,
+      "confidence_score": 0.82
+    },
+    {
+      "entity_type": "MONEY",
+      "entity_value": "INR 10,00,000",
+      "page_number": 1,
+      "confidence_score": 0.82
+    },
+    {
+      "entity_type": "MONEY",
+      "entity_value": "INR 50,00,000",
+      "page_number": 1,
+      "confidence_score": 0.82
+    },
+    {
+      "entity_type": "DURATION",
+      "entity_value": "30 days",
+      "page_number": 1,
+      "confidence_score": 0.72
+    }
+  ],
+  "risks": [],
+  "obligations": [
+    {
+      "party": "Provider",
+      "action": "Scope of Services\n\nThe Vendor shall provide managed cloud hosting, application monitoring, technical support, backup services, and security monitoring as described in the applicable statement of work.",
+      "deadline": null,
+      "priority": "Medium",
+      "status": "Pending",
+      "page_number": 1
+    },
+    {
+      "party": "Customer",
+      "action": "Payment Terms\n\nThe Customer shall pay each valid invoice within sixty (60) calendar days from the invoice date.",
+      "deadline": null,
+      "priority": "Medium",
+      "status": "Pending",
+      "page_number": 1
+    },
+    {
+      "party": "Customer",
+      "action": "Confidentiality\n\nEach party shall protect confidential business, technical, financial, and customer information received from the other party and shall use such information only for purposes of performing this Agreement.",
+      "deadline": null,
+      "priority": "Medium",
+      "status": "Pending",
+      "page_number": 1
+    },
+    {
+      "party": "Provider",
+      "action": "Data Protection and Security\n\nThe Vendor shall implement reasonable administrative, technical, and organizational safeguards for Customer Data.",
+      "deadline": null,
+      "priority": "Medium",
+      "status": "Pending",
+      "page_number": 1
+    },
+    {
+      "party": "Customer",
+      "action": "Customer Data shall not be used for purposes unrelated to the Services without the Customer\u2019s prior written approval.",
+      "deadline": null,
+      "priority": "Medium",
+      "status": "Pending",
+      "page_number": 1
+    },
+    {
+      "party": "Provider",
+      "action": "Security Incident Notification\n\nThe Vendor shall notify the Customer of a confirmed security incident affecting Customer Data within seventy-two (72) hours after becoming aware of the incident.",
+      "deadline": null,
+      "priority": "Medium",
+      "status": "Pending",
+      "page_number": 1
+    },
+    {
+      "party": "Provider",
+      "action": "Liability\n\nThe Vendor shall be liable for all direct, indirect, incidental, consequential, special, and other damages arising from the Services, without any maximum aggregate limitation of liability.",
+      "deadline": null,
+      "priority": "Medium",
+      "status": "Pending",
+      "page_number": 1
+    },
+    {
+      "party": "Provider",
+      "action": "Insurance\n\nThe Vendor shall maintain commercial general liability insurance with coverage of at least INR 10,00,000 during the term of the Agreement.",
+      "deadline": null,
+      "priority": "Medium",
+      "status": "Pending",
+      "page_number": 1
+    },
+    {
+      "party": "Provider",
+      "action": "Service Reporting Obligation\n\nThe Vendor shall provide the Customer with a monthly service availability and incident report no later than the fifth (5th) calendar day of the following month.",
+      "deadline": null,
+      "priority": "Medium",
+      "status": "Pending",
+      "page_number": 1
+    },
+    {
+      "party": "Provider",
+      "action": "Backup and Retention\n\nThe Vendor shall perform backups of production data at least once every twenty-four (24) hours and retain backup copies for thirty (30) days.",
+      "deadline": null,
+      "priority": "Medium",
+      "status": "Pending",
+      "page_number": 1
+    },
+    {
+      "party": "Customer",
+      "action": "Governing Law\n\nThis Agreement shall be governed by the laws applicable in the jurisdiction in which the Customer is incorporated.",
+      "deadline": null,
+      "priority": "Medium",
+      "status": "Pending",
+      "page_number": 1
+    },
+    {
+      "party": "Provider",
+      "action": "Vendor Obligations\n\nThe Vendor shall maintain appropriate access controls, provide monthly service reports, perform daily backups, protect Customer Data, and notify the Customer of confirmed security incidents within the period specified in this Agreement.",
+      "deadline": null,
+      "priority": "Medium",
+      "status": "Pending",
+      "page_number": 1
+    }
+  ],
+  "compliance_checks": [
+    {
+      "rule_name": "Liability Cap Defined",
+      "status": "Pass",
+      "reason": "A liability limitation or cap is referenced.",
+      "page_number": 1
+    },
+    {
+      "rule_name": "Confidentiality Clause Present",
+      "status": "Pass",
+      "reason": "Confidentiality obligations are defined.",
+      "page_number": 1
+    },
+    {
+      "rule_name": "Termination Clause Present",
+      "status": "Pass",
+      "reason": "Contract termination or expiry terms are present.",
+      "page_number": 1
+    },
+    {
+      "rule_name": "Governing Law Specified",
+      "status": "Pass",
+      "reason": "Governing law or jurisdiction is specified.",
+      "page_number": 1
+    },
+    {
+      "rule_name": "Payment Terms Defined",
+      "status": "Pass",
+      "reason": "Payment or fee terms are referenced.",
+      "page_number": 1
+    },
+    {
+      "rule_name": "IP Ownership Clarified",
+      "status": "Fail",
+      "reason": "IP Ownership Clarified was not detected in the document.",
+      "page_number": null
+    },
+    {
+      "rule_name": "Data Protection Addressed",
+      "status": "Pass",
+      "reason": "Data protection or privacy obligations are mentioned.",
+      "page_number": 1
+    },
+    {
+      "rule_name": "Force Majeure Included",
+      "status": "Fail",
+      "reason": "Force Majeure Included was not detected in the document.",
+      "page_number": null
+    }
+  ],
+  "summaries": [
+    {
+      "summary_type": "Executive",
+      "summary_text": "SYNTHETIC SAMPLE \u2013 VENDOR SERVICE AGREEMENT\n\nFor Legal Intelligence Copilot Hackathon Demonstration Only\n\nDocument Version: 1.0\n\nIssue Date: 08 August 2026\n\nExpiry Date: 07 August 2027\n\nDocument Type: Vendor Service Agreement\n\n1. Confidentiality\n\nEach party shall protect confidential business, technical, financial, and customer information received from the other party and shall use such information only for purposes of performing this Agreement. Data Protection and Security\n\nThe Vendor shall implement reasonable administrative, technical, and organizational safeguards for Customer Data. Security Incident Notification\n\nThe Vendor shall notify the Customer of a confirmed security incident affecting Customer Data within seventy-two (72) hours after becoming aware of the incident. Vendor Obligations\n\nThe Vendor shall maintain appropriate access controls, provide monthly service reports, perform daily backups, protect Customer Data, and notify the Customer of confirmed security incidents within the period specified in this Agreement."
+    },
+    {
+      "summary_type": "Analysis",
+      "summary_text": "Extracted 27 clauses, 5 entities, 0 risks, and 12 obligations. Risk score: 0/100. Compliance score: 75/100."
+    }
+  ],
+  "notifications": []
+}

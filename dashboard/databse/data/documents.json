@@ -1,0 +1,34 @@
+[
+  {
+    "id": "1a519311-c4e9-43be-ba37-ec6b9b33dd57",
+    "title": "Synthetic_Vendor_Service_Agreement_Hackathon.docx",
+    "document_type": "DOCX",
+    "status": "ANALYZED",
+    "version": "1.0",
+    "language": "English",
+    "page_count": 1,
+    "summary": "SYNTHETIC SAMPLE \u2013 VENDOR SERVICE AGREEMENT\n\nFor Legal Intelligence Copilot Hackathon Demonstration Only\n\nDocument Version: 1.0\n\nIssue Date: 08 August 2026\n\nExpiry Date: 07 August 2027\n\nDocument Type: Vendor Service Agreement\n\n1. Confidentiality\n\nEach party shall protect confidential business, technical, financial, and customer information received from the other party and shall use such information only for purposes of performing this Agreement. Data Protection and Security\n\nThe Vendor shall implement reasonable administrative, technical, and organizational safeguards for Customer Data. Security Incident Notification\n\nThe Vendor shall notify the Customer of a confirmed security incident affecting Customer Data within seventy-two (72) hours after becoming aware of the incident. Vendor Obligations\n\nThe Vendor shall maintain appropriate access controls, provide monthly service reports, perform daily backups, protect Customer Data, and notify the Customer of confirmed security incidents within the period specified in this Agreement.",
+    "risk_score": 0,
+    "compliance_score": 75,
+    "metadata_json": {
+      "file_path": "uploads\\75b5da25-dab5-4ad5-92ab-2dc2a1ae6ac3.docx",
+      "file_size": 38329,
+      "original_file_name": "Synthetic_Vendor_Service_Agreement_Hackathon.docx"
+    },
+    "file_path": "uploads\\75b5da25-dab5-4ad5-92ab-2dc2a1ae6ac3.docx",
+    "file_size": 38329,
+    "original_file_name": "Synthetic_Vendor_Service_Agreement_Hackathon.docx",
+    "upload_date": null
+  },
+  {
+    "id": "12b5ca36-4ddc-4831-98df-2c8b75c2082a",
+    "title": "Synthetic_Software_License_Support_Agreement.pdf",
+    "document_type": "PDF",
+    "status": "UPLOADED",
+    "version": "1.0",
+    "language": "English",
+    "page_count": 2,
+    "upload_date": null,
+    "summary": null
+  }
+]
