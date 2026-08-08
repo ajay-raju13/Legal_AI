@@ -13,7 +13,7 @@ from typing import Any
 from huggingface_hub import InferenceClient
 from pinecone import Pinecone
 
-from document_parser import extract_clauses, summarize_text
+from .document_parser import extract_clauses, summarize_text
 
 # Initialize API Clients
 HF_CLIENT = InferenceClient(token=os.getenv("HUGGINGFACE_API_KEY")) if os.getenv("HUGGINGFACE_API_KEY") else None

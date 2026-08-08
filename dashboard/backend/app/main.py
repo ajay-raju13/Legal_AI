@@ -17,8 +17,8 @@ from datetime import datetime, timedelta, timezone
 from fastapi.security import OAuth2PasswordBearer, OAuth2PasswordRequestForm
 from fastapi import Depends
 
-from document_parser import extract_text
-from legal_extractor import analyze_document
+from .document_parser import extract_text
+from .legal_extractor import analyze_document
 
 SECRET_KEY = "hackathon_super_secret"
 ALGORITHM = "HS256"
@@ -436,11 +436,11 @@ def health():
 
 @app.post("/documents/upload")
 async def upload_document(file: UploadFile = File(...)):
-    allowed_extensions = [".pdf", ".docx"]
+    allowed_extensions = [".pdf", ".docx", ".jpg", ".jpeg", ".png"]
     extension = Path(file.filename).suffix.lower()
 
     if extension not in allowed_extensions:
-        raise HTTPException(status_code=400, detail="Only PDF and DOCX files are supported.")
+        raise HTTPException(status_code=400, detail="Only PDF, DOCX, and image files are supported.")
 
     file_id = str(uuid.uuid4())
     safe_filename = f"{file_id}{extension}"

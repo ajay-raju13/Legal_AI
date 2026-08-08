@@ -5,6 +5,29 @@ import re
 from collections import Counter
 import heapq
 import string
+import io
+try:
+    from PIL import Image
+    import pytesseract
+    import os
+    
+    # Configure path for Windows users if typically installed
+    tess_path1 = r'C:\Program Files\Tesseract-OCR\tesseract.exe'
+    tess_path2 = r'C:\Program Files (x86)\Tesseract-OCR\tesseract.exe'
+    
+    if os.path.exists(tess_path1):
+        pytesseract.pytesseract.tesseract_cmd = tess_path1
+    elif os.path.exists(tess_path2):
+        pytesseract.pytesseract.tesseract_cmd = tess_path2
+    # else, pytesseract will try to find 'tesseract' in system PATH
+except ImportError:
+    Image, pytesseract = None, None
+from docx import Document
+from pathlib import Path
+import re
+from collections import Counter
+import heapq
+import string
 
 
 def extract_pdf_text(file_path: str):
@@ -19,8 +42,18 @@ def extract_pdf_text(file_path: str):
     pdf = fitz.open(file_path)
     pages = []
 
-    for page in pdf:
+    for page_num, page in enumerate(pdf):
         text = page.get_text()
+        
+        # OCR Fallback if page is entirely an image (no embedded text layer)
+        if not text.strip() and pytesseract:
+            try:
+                pix = page.get_pixmap()
+                img = Image.open(io.BytesIO(pix.tobytes("png")))
+                text = pytesseract.image_to_string(img)
+            except Exception as e:
+                print(f"OCR Error on page {page_num}: {e}")
+                
         pages.append(text)
 
     full_text = "\n\n".join(pages)
@@ -48,6 +81,24 @@ def extract_docx_text(file_path: str):
     return full_text, page_count, pages
 
 
+def extract_image_text(file_path: str):
+    """
+    Extract text from an image file using OCR.
+    """
+    if not pytesseract or not Image:
+        raise ValueError("OCR library (pytesseract or Pillow) is not available.")
+    
+    try:
+        img = Image.open(file_path)
+        text = pytesseract.image_to_string(img)
+    except Exception as e:
+        raise ValueError(f"OCR processing failed: {str(e)}")
+        
+    pages = [text] if text.strip() else []
+    page_count = 1 if pages else None
+    return text, page_count, pages
+
+
 def extract_text(file_path: str):
     """
     Automatically select the correct parser based on file extension.
@@ -61,8 +112,10 @@ def extract_text(file_path: str):
         return extract_pdf_text(file_path)
     elif extension == ".docx":
         return extract_docx_text(file_path)
+    elif extension in [".jpg", ".jpeg", ".png"]:
+        return extract_image_text(file_path)
     else:
-        raise ValueError("Unsupported file type. Only PDF and DOCX are supported.")
+        raise ValueError("Unsupported file type. Only PDF, DOCX, and images are supported.")
 
 
 def _tokenize_sentences(text: str):
